@@ -45,6 +45,8 @@ Developed an Excel dashboard to monitor customer complaints, resolution rates an
 
 **Tools:** Excel, Pivot Tables, KPI Reporting
 
+[View Project](https://github.com/sakshiraje25/QuickCare)
+
 ### Customer Behaviour Analysis
 Analysed customer shopping patterns, purchasing behaviour and revenue trends to identify business insights.
 

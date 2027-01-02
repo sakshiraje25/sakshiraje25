@@ -36,9 +36,12 @@ Currently seeking entry-level Business Analyst opportunities.
 ## Featured Projects
 
 ### Retain360 — Customer Churn & Retention Analysis
-Analysed customer churn patterns, identified high-risk customer segments, developed a Power BI dashboard and documented business requirements and retention recommendations.
 
-**Tools:** Excel, SQL, Power BI, Business Analysis Documentation
+Analysed 7,043 telecom customer records to identify churn patterns and recommend retention strategies. Created business requirements, user stories, process maps and an interactive Power BI dashboard.
+
+**Tools:** SQL, Power BI, Microsoft Word, Draw.io
+
+[View Project](https://github.com/sakshiraje25/Retain360)
 
 ### QuickCare — Customer Complaint Analysis
 Developed an Excel dashboard to monitor customer complaints, resolution rates and service performance.
